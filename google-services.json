@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12827810402",
+    "project_id": "complaint-reporter-86858",
+    "storage_bucket": "complaint-reporter-86858.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12827810402:android:9aad74fc85fa501af04f3b",
+        "android_client_info": {
+          "package_name": "com.example.publiccomplaintreporter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgLe5dfrx_IJ-enSx7qzQiie4iGP7-2ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

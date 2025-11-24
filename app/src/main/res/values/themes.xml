@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Use an AppCompat theme because activities extend AppCompatActivity -->
+    <style name="Theme.PublicComplaintReporter" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
